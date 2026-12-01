@@ -1,0 +1,35 @@
+@file,1,PIONEER DDJ-SB
+NoFunction,,Button,,900B,910B,,,,900B,910B,,,,Play/Pause
+NoFunction,,Button,,900C,910C,,,,900C,910C,,,,Cue Set/Play Cue Back
+NoFunction,,Button,,9017,9117,,,,9017,9117,,,,Vinyl Mode On/Off (for JOG)
+NoFunction,,Button,,901A,911A,,,,901A,9818,,,,MasterTempo On/Off
+NoFunction,,Button,,9023,9147,,,,9023,9147,,,,Tempo Range
+NoFunction,,Button,,9047,9148,,,,9047,9823,,,,Play/Pause
+NoFunction,,Button,,9048,914E,,,,9048,9160,,,,Jump to track start
+NoFunction,,Button,,904E,9158,,,,904E,9822,,,,SLIP mode On/Off
+NoFunction,,Button,,9058,915C,,,,9058,911A,,,,Sync On/Off
+NoFunction,,Button,,905C,9160,,,,905C,981B,,,,Master On/Off
+NoFunction,KeyLock+Shift,Button,,9060,9810,,,,9060,9813,,,,Tempo Range
+NoFunction,,Button,,9710,9811,,,,9710,9148,,,,
+NoFunction,,Button,,9711,9812,,,,9711,982B,,,,
+NoFunction,,Button,,9712,9813,,,,9712,981A,,,,
+NoFunction,,Button,,9713,9818,,,,9713,9812,,,,
+NoFunction,,Button,,9718,9819,,,,9718,9811,,,,
+NoFunction,,Button,,9719,981A,,,,9719,9819,,,,
+NoFunction,,Button,,971A,981B,,,,971A,9829,,,,
+NoFunction,,Button,,971B,9820,,,,971B,982A,,,,
+NoFunction,,Button,,9720,9821,,,,9720,9158,,,,Loop in/Loop in adjust
+NoFunction,,Button,,9721,9822,,,,9721,9828,,,,Loop out/Loop out adjust
+NoFunction,,Button,,9722,9823,,,,9722,9821,,,,Reloop/Exit
+NoFunction,,Button,,9723,9828,,,,9723,915C,,,,Loop Size Select (Half)
+NoFunction,,Button,,9728,9829,,,,9728,914E,,,,Loop Move left
+NoFunction,,Button,,9729,982A,,,,9729,9820,,,,Loop Move right
+NoFunction,,Button,,972A,982B,,,,972A,9810,,,,RE-TRIGGER
+NoFunction,,Button,,972B,,,,,972B,,,,,Loop Size Select (Double)
+NoFunction,,KnobSlider,,9026,,,,,,,,,,Tempo Control
+NoFunction,,KnobSlider,,B01B,,,,,,,,,,Tempo Control
+NoFunction,TempoSlider,KnobSliderHiRes,,B000,,,,,,,,,Fast;,Tempo Control
+NoFunction,TempoSlider+Shift,KnobSliderHiRes,,B005,,,,,,,,,Fast;,Tempo Control
+NoFunction,,KnobSliderHiRes,,,B100,,,,,,,,,Tempo Control
+NoFunction,,KnobSliderHiRes,,,B105,,,,,,,,,Tempo Control
+NoFunction,,Button,,,,,,,B01B,,,,,Tempo Range

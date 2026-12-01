@@ -1,0 +1,5 @@
+<resources>
+<!--    <string name="app_name">DjControllerBridge</string>-->
+    <string name="app_name">DJ Controller Bridge</string>
+    <string name="midi_service_label">DJBridge</string>
+</resources>

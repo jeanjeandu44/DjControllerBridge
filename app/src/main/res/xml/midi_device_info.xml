@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<devices>
+    <device manufacturer="Pioneer" product="PIONEER DDJ-WeGO2" name="PIONEER DDJ-WeGO2" version="1.0">
+        <input-port name="input" />
+        <output-port name="output" />
+    </device>
+</devices>

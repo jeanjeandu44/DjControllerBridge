@@ -1,0 +1,934 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<main>
+  <version major="1" minor="0"/>
+  <controller kind="midi">
+    <id ID="3085373326"/>
+    <properties Model="DDJ-200" Manufacturer="Pioneer" Version="1.0" Publisher="Mixvibes"
+                PCDevice="DDJ-200" MacDevice="DDJ-200" HiRes="on"/>
+    <icon Data="9344.IBkSG0fBZn....PCIgDQRA....D....PHX....fpoEm2....DLmPIQEBHf.B7g.YHB..XHQRDEDU3wY6atGbUUe1u+y5xdsujKjctegDLAH.IHjDvDDSH.h.Jn7BcjVEUD0NV025fcNd5zZqUqu8LSGeGqmVG6EsbN5qcDrGZOGubpfnBuAiAPtJWhg.IDB4FIgrS12Vq8Zs9c9i3ZYRv40dNsUs0yyLYxk8ZuW+9882yy2muOOOqHYaaK3qnlttts7WzKhuns++.veNWjPHPRRBIIo+Vud9b2T+y4hd4W9kIyLyjd5oGV6ZWKolZpHD+iA0gzmEI3K8RuDQiFkJpnBxHiLnwFaj.ABPnPgXiabinnn740Z8u5lttt8kA.Nt46ZW6hyctygPHb+RRRx86IRj.ud8RznQwvvfG5gdHjkGMh5uW7Nz00surP.aaad1m8YQRRBYYYrssozRKkYLiYv1291YW6ZWnoogkkEwiGmPgBQEUTAs2d6roMsIVxRVB+ve3Oz0y3K6fwk4A7TO0S4twMMMYO6YOnnnfhhBRRRXYYQhDIHQhDnqqSznQIZznDNbXhEKFkVZoHKKyBVvBHVrX7LOyy3547kMabg.O+y+7zau8hrrLm+7mmku7kyS9jOIppp3wiG2PCaaa.HVrXru8sOjjjb+aNlrrL+xe4ujicrigsssKnsksrkuTAD5551RIRjP7i9Q+HrrrPUUkt5pKtga3F3ge3GljSNYTTTn4laFUUUV+5WOCMzPzTSMQu81KkTRITRIkvQNxQn+96+x.hUtxUR94mO111XaaiPHvzzDCCCdkW4U9BOsptttszl27lEvnmZ2zMcS7i+w+Xdm24cF2EpnnvccW2EaYKawciDHP.9Y+reF268dubK2xsPFYjAOyy7Li68cvCdPpu95YUqZUTXgERGczw37HrrrH8zSmsrksfllF.rrksLZrwFIRjHet..pwhECIIITTT3lu4alyblyPpol53tvq+5udBEJDVVVbK2xsvq8ZuF555rvEtPjjjvqWuTbwEeY2fxJqLxLyLoiN5fUrhUvoO8oQHDtffppJW3BWfUrhUfssMojRJzd6s+4pmgxrm8reLaaaFYjQnu95iW7EeQFXfAFWrZqs1JM2bybK2xsv1111vvv.III1111FaZSahctycxu+2+6G2GrllFm9zmlgGdXN24NGwhEim3IdB1wN1AllltdABgfZpoF5niN3cdm2g.ABfrrLACFjpppp+lt4srrDR25sdqhEtvExu3W7KHQhDrgMrAlyblC27MeyWNZonvBVvBH+7yG+98yd26do81a+SkD7XG6Xr4MuYhFMJM2byrfEr.DBAIRjv0CPHDXYYQas0F.zUWcQQEUDwiGmrxJKTUUQVVlG+webV0pV037L5u+9IyLy7uH.PWW2VZ8qe8h67NuSti63NHu7xCKKKpu9546+8+9TTQEgrrLVVV+Y+gVXgExhW7ho2d6Ecccrss4fG7fTc0UCfaHfifp96ue5t6twxxhjRJIhFMJojRJjc1Y6dcvnBzLMM42869cr5UuZ.X3gGlgFZn+h..YCCCdtm64Hd73DIRDz004O8m9SrxUtRt8a+1IVrX3ymOWdhIZNb.+w+3ej669tOVwJVAm7jmjAFX.hEKFW3BWvMKfooIlllXaaybm6bo7xKmt6tafQ8ZV4JWIkTRI32ueLMM+XEnv8r46A8DixUsgMrA5ryNIVrXXZZ9WLegzJW4JENn669tuK4jSNjVZoQ73wcWrYjQFL6YOahGONZZZjSN4PnPgHRjHXZZxoN0oviGOLzPCQ94mOllljSN4vYO6Yos1ZiJpnBWwU555DKVLhEKFBgfgGdXjkkQSSiLyLSLMMQUUcL5KjPBOXXOBYkdNr+8uerrrvqWuHIIwTlxTvxxhCbfCPxIm7+W6AHs3EuXgrrrq99FZnAl7jmLJJJ32ueLLLv11FUUUW.YRSZRXZZR73ww11ljRJI74yGxxxDOdbhGONiLxHDIRDJszRwiGO.vUdkWIG+3GmgFZHWQWACFj96ueBFLHuvK7Bbe2288opbLd73HKKiooICLv.jYlYRu81KSdxSFYYYDBA974igFZHN8oOsacIeV.frivDCCC.nt5pizSOcRjHAQhDgfACB.IRjfbxIG750KgCGFe97Qd4kGYlYlXYYwfCNHSYJSgAFX.N6YOKYkUVtxhsrr3m7S9IHDBN3AOna5P.RKszHszRiu9FtUdzG8GfygwXK7x11l1ZqMWfKqrxhu1W6q4t1jkkQQQg3wiSxImLM0TSL8oOcJszR+L6kgT0UWsvovG.RM0TYQKZQ7FuwaP3vgokVZgfAC55Bqoo49gZZZ5dpLxHivTm5TwzzDMMM2SEaaapnhJ3EewWjoLkoP2c2M111HIIwrl0rPRRBccclRQEPY4qvfQkX1yudd9s7hfPPO8zia7dN4jCwiGmzRKMrsswqWuHDB73wi68x4vxwqyAncxF42ue2+ltttszhpqNQQEVDeTamAQBSWjwzzj4O+4SSM0DRd7fkUBvvBOxBhYKPU9SHDUTTvzzDud8NJp9wnsSHgppJG6XGC.RO8zofBJvkCHPx9Iu7xiKzdGrroJy2cEmmq86GkTxvOS6ZVCaaaaifAChWudomd5gbyMW73wCd85ECCCRKszHVrXXaaihhh6lyoDdGyAzkkkQWWmlatYrrrrk6r81PZnnXZXP0UWsaEe.7AevGfppJHLHmN6jmIyLYwRp3ymOzzzPSSCUUUps1ZcQbmaliPmw5cAPf.AbyJnppRgYkDgu3kH0ry.+ksJV8KVNkecqFifkxq9pupqV.+98yUcUWEolZp30qWtsa61bSa5.1NaXEEEJt3hIXvf7C9A+.N1wNFszRK7QezGQSM0Dabiajq+5udV5RWJR4O4hDGptkycdoVQtqAnGYAn3koM0oRyM2LaXCaflZ3cYCs2FKMX17niDg8ZoisjBUVYkbvCdP2XLKKKjjjb6WfCq+u9W+qY0qd0XXXP94mO4latDZjKQQYEjW3qM.O1eRkFOmB4meJDwTgic3iiGOpL3.CRpolJ986mq8ZuVZrwFwiGOnnn3xsL1XagPPFYjA+leyugZqsV750KZZZ3ymO73wCd73wkiQHDiFBzxhpW7fQByA6oW7HDHrMX60b0r4tt.inafQ73jbfjIi7xhxlZorm8rGWhKOd7vN1wNnzRKknQihjjja73XCErrrvxxhXwhwcdm2Iae6aebudf.AX1Yjf+oJM4+xV6fi1sAJJJjat4RWc0EEWbwtdMNdTN.tPHPVVloO8oyC+vOLKaYKCOd7fllFd73AU0Q8X850qK.zc2cSu81KBgvVZFyd5hEkaw7CkrYc6uI1w0d8rnCd.FLdLzUsHsvFjZ1oiURIwwO5IYIKYIDKVLN8oOMppprhUrBNvAN.RRRzSO8PwEWL82e+jRJoLNkbBg.CCCTUUcyyOVKAfHgMmt0SQxARFYYYxJqrbeONDqd85kHQh3FuKIIwRVxRXMqYMrpUsJWMENdIgBEBEEEV1xVFyZVyhcu6cywO9wcNTrkmjNzPGmkU06EX3BJj6wxleW0WEHIPNgDaY4WGyqh4Rt4VHABDf28ceW1291GBgfryNaNzgNDBgfG6wdLTTT3bm6bDIRDBEJD8zSOTd4k6lJKPf.LyYNyKKOukkExVVXYpiLxHKKippJ268dunoo4J5QSSiXwh4FuKDB9deuuGG8nGk0st041qgvgCSnPgXngFhoO8oyl27l4Tm5T7zO8SyQNxQXoKcoTc0US5omNRYlUZhTFwfElaZnO8YRqc2KwrrXEUUE21g1O2rtfYLioyHiDg3QBSqs1JIkTRt5BDBAScpSkScpSwPCMz3b6000o3hKdzM3XZXpjjD0VaszPCM3Rfsl0rF5ryN40dsWinQixUbEWAABDvMaghhx3h4EBAWy0bMzRKsv5V25367c9NLQSSSiZpoF16d2KyYNygidzixANvAnlZpAaaapt5psUdnoVxiUzrlIG3iNEGomAnGigHkKEiyFeD9eqphhpBR1vzJoDdq25sbS2jc1Yie+9Id73TVYkQu81KyctykVasU2EfrrLqZUqhye9y6tvcHL6niN.FUg2i7HOBO+y+7zUWcge+9wmOeteFisUbi0ywzzjSbhSP3vgIyLyz0SbrVokVJG9vGFgPPe80GO2y8bzau8Rc0UG6bm6jbyMWgx.Yl1i8eRNYL7.ue3AIftfWYw0wNBEgQFIBUVQkLyYNS1912NEWbwnoowJW4Jou95C.lyblC6e+6m4O+4ygO7gomd5gryNahDIBye9ymSbhSbYadmZHbHnZngFFWa2AbS+MVxuwd5OzPCQ5omN11132ueZs0VuL.nfBJfZqsVNyYNiKmPmc1I+7e9OG.Ju7xERkMqYHz0jvaba95oFfNF7RrOuAXAK7Zb0C7xu7KSEUTACLv.jc1YS2c2Md850kMdwKdwr6cuaZokVnnhJBSSS73wCVVVbC2vMvt28tG2hqqt5ZbdI4jSNjbxIy.CL.ZZZtJ5bTZNVcDeb5KtvEtfaWnpt5pYSaZSrrksrwA.xxxrjkrDBEJDeiuw2fKdwKxu829aY4Ke4HDBdq25srkVzhVjHZznDIRD2MzRW5RYW6ZWLu4MO1291G.3wiGz00cKKdhBbbjDu7kubdy27Mwz1BYUUvLA28FuWZt0SRZokl6.WFqKdN4jC111TRIkPmc1IkUVY7ge3Ghhhx3xj.PlYlICO7vblybFxJqrPSSi3wiyhVzhn1Zqk6+9ueln4b56ymO2pT+XvzV1wEJ6rylzSOcrrrXW6ZW.iRhL17t23MdityHvYyOw1k2XiMhOe9HflFy87cwcgJy781M6aeuO6XG6.aaappppbmsfCyse+9oiN5f0st0wwN1wbc+mn0e+86JnJZznDHP.73wCG5PGhFZnA9fO3CbOfbLGUoiLxHzZqsNttTKO1KH6rylLxHCxJqrvmOezTSM4l29a+s+1ryctyQkFy3m3iS76jlzjPHDDMZThaZwWu3h4AmwTogt5DY6OgEu2d6kYNyYRd4kGyXFyfDIRfggAUVYkrsssMrrrvzzjvgCyi+3ONgCG1Mu+XGS2vCOLCN3f.iRl1TSMw27a9MYcqacbnCcH762+mYYwRW8Ue0hINbCGBHGRod6sW2M9XMKKKzzzX3gGFCCCJpnhnu95CSSSVwJVAUTQE7JuxqPe80GpppnnnPnPgnjRJg1ZqMxO+7o81aGEEEpolZ3PG5PtKXmPpN5nClxTlBSaZSyknarfvYO6YovBKjrxJKFYjQbyRoqqSlYlIEWbwbG2wcPt4lK+ze5OkCe3CiGOd3a8s9Vr5UuZaoZqsVgSwKikE1o7xfACR73wQRRhPgBgo4mTwnC6bKszBYjQF32ue2hSpqt53Dm3DttxNetNCU8QdjGgG8QeTTTTHqrxh95qOLLLbSA5bfLV8CS7KmWuyN6jLxHCxHiLXjQFYb8SvovsAGbP26kSmnhGO9niFy11l5pqNWVeGzcrMDURRh.AB3R5LzPC4BFd73gyctygppJFFFr10tVtzktDM2byiawLQyoVdmThZZl7zO1iw5W+sy5tgql4rrMv+5S8jtu+wd37oEFlHQBWUj4kWdL3fChggAd73wsBUmZB93JUG8YDRVVl268dOZpoln95q+xDe3XQhDggFZH73wCACFjrxJK2oDmYlYRhDIn95qm3wiyq+5uNW7hWjDIR7IwaeJckYzhnf35g4Yuu0xRWysxW+lpks9FuGe2G79Ykq9eBarXY0WOpppWFwnCvjHQBTTTviGOLxHiv4O+4IVrXtquRJoDWu4HQh3F17o9.RHIIgggA0We8tk053J5HqUHDjbxI6py2xxhN6rSprxJwxxhVasU2weooogoo43XmcVzd858iuGI3oVrDoVPtbnn4v28m8Zbg+qKfm8h0hwae.TJoHdo+8cissMkUVYbpScpKCHjkkwvvXb2GmBybJQeBBpt7GPhIZlllTas055Q3bB33V576omd5ttjc2c2tUw4.PiMLvYQXaaiMBRN8jYVyZFz3tajMslkRkocI9ficBNrQYbkQhxSumcitvBTf+47KhW0BT74iqb1kRBSaNwINw3VW55532ue2xkERfrsIVV1HTTAaWRzOa.Xra18su8wC9fOnas3Sr3DKKKxImbbG4kttNgBE5SE.DBPXoy0cuyi+se0aPjyFGYudQxmM4k0jwikf4N+p3wa+b78Zucd8AGjqV0OWQEWIKL2B3Ae0+.2yMsF10g9PLrzotEUG6d261seDN2KKaa1ya75TcUyCSYIjmzjHYe9cHm+yC.lnIDBprxJGGA2XY6cNcc5yuSSHbH8LLL.gEIkePTJbPNzK2NoO4rXvt6maeayi266LH2XEUwqd7lP1RBKUE9oETHOWyeD25RVJ2yqrUDBPSRg+yycNb1xlEGdGuMCEPCinwXsqcsryctyQaNplJqNXF7T4jMWL0zXAu5+KzSIEmLO++F.LVf3gdnGhFZngw4B57yNfwTlxTHb3v3LD1PgBA.pdf5+WlLkTdgTSVEva20g42b2+6bmYubdpc7ZXZIPSRhBxNCTSJUFwPm5KeZ7jVZ7Dm3Dzdzn3+JmN2X9yju4q7ugLRr5qa4bzyzLgGNB+yO38yy+q9srwMtQz74kWZK+2ItYBRKszXvAGj4N249WF.3XwhEi.ABv7l27FWXgynqbBORIkTvue+tfT2c2Ml.XKHdrP3yaxbMKrZN7V+evGgD1VV3GAe2JqhiNzkXN0rXdg8uKjEPjXVLMIAUnEf+am6LDAPHCKQUgBVzho1fSls21Q3jc2OpppjvxjQBMLyctyk8su8wsca2FQiF8uN.fi4LqfppppwwM.iuddIIIxM2bc4QFbvA+3GHBaD5VnljO157lGSxmGNwvCwq0WHdg2+8.KARpJDzxh.EjIBYeHDVr3qpJdhAFhWLZb9CG6CYEUeU7y+fCRzXw.epLWUuLPZAIszRiie7iyzm9zcl30ecAfwZBgfO7C+Ptq65t.FUqtSmcbdcgPP5om93FFZas0FB.wGGFM6qtFdxSeBt9CeJ5QRFaYU11RWH+O0Er0F2K2wJVI65jeHwzEXYGghm1z4O3M.k+1uKQ.RQUg6bJSisNxkbOj5s2dQRRhBKrv+1A.SDLJu7xc27SL0niWxXedh5ryNGMmtsIFxxjdxovuJ+BHPRIwyEPkm+O7ljvJJXCpRP4BI5NiIgshWjjkorqnDdZYneUEtsSeJ7H6089GLXPrrrHb3ve9..NlkkEOvC7.zXiMNNQIiMLQQQgRJoDWhRmBhb.JEEEpVSvSV3j45ZX+bVaAGeg0wF5pGNx4aAUIEt45WN64DGFCIariOp.LCCCpnhJ38e+2mBJn.TUUo2d68yW..9D4vFFFTUUU45IzUWc4JbofBJvEvJnfBb8XtvEt.whECEgEwPlhxLC9WRII1X6cf9k5mgMR.iNQcN20rTtpScDjU0HojRh7xKO5qu9n0Vak7xKOLLLnlZp4ye.Xhlsssq7YG.Hb3vHIIQRIkjqGRkUVoyvLHQhDzd6sOprbjPW1lq2ie9WKsTpaOuK691tcl2NdSV70bM7N6dOtByBGNLSZRSBud8RZokFW7hW7Kd.Xr1d1yd3tu66FMMMBDH.m6bmivgCSIkTx3dzZJrvBQQQgDIRvoO8ocqJ0TXREkWNETP97lu4aSc0uH16d2KW60dsr0stUVxRVBpppbjibDRjHAABD3KW..7IDjyd1y1sHKOd7PjHQvue+.eBWwrm8ro+9628zs8t5DgkMpBarkDHrjb4Mb5MfyjhVvBV.m7jm7Ke.fi4rIW+5WOG8nGESSSz00I0TS0MSgSUp986mfAC5Rl1RKs3VEqiUYkUxQO5Qc8j93tZ+kW.XhVrXwXdyadtpKcJHafAFfbyMWLLLvxxhRKsT2X9AFX.5omdbAJGuqwzxu+9A.brDIRPYkUlaWdhGONm+7mmLxHCRIkT.F064JthqvsqVIRjfVZoE2mWAmNa2Zqs92e.vXscsqcwC7.O.olZpzVas41U5wJtRWW2c.sszRKDMZT73wCm8rm8uO8.ln4vUTbwEOtAoLwApXXXfttNpppTSM0vq+5u9mzTzu.W++UybDXs5UuZN9wO9k06PKKKLLLPSSycXsep+OC8OJlCgnS1.Go2icR0+CM..3N8nbyMWBDH.czQGtZIfuB..N1X6CwX4E9Jy+6veZCRww9JA.7ej8Ud.3+SzNryPNbpu1.....PRE4DQtJDXBB.......D...PA..............D..........eLydV.vB..HTixbT5+G.....................................im5fB...v3C5oNn....FjxbT5+G...0oLGk9+A..nVJyQo+e...1hxbT5+G..fvnLGk9+A..fSJyQo+e...lhxbT5+G...nnLGk9+A...................................................................D...PA..............D..........KLyYV..C..HTixbT5+G.....................................im5fB...v7C5oNn....FjxbT5+G...0oLGk9+A..nVJyQo+e...1hxbT5+G..fvnLGk9+A..fSJyQo+e...lhxbT5+G...nnLGk9+A..................................................................PD...PA..............D..........GLyTV.PC..HTixbT5+G.....................................im5fB...Pvx4oNn....FjxbT5+G...0oLGk9+A..nVJyQo+e...1hxbT5+G..fvnLGk9+A..fSJyQo+e...lhxbT5+G...nnLGk9+A...................................................................D...PA..............D..........yLyWV.fC..HTixbT5+G.....................................im5fB...v.D5oNn....FjxbT5+G...0oLGk9+A..nVJyQo+e...1hxbT5+G..fvnLGk9+A..fSJyQo+e...lhxbT5+G...nnLGk9+A..................................................................PD...PA..............D..........uLyRV.vC..HTixbT5+G.....................................im5fB...XFM4oNn....FjxbT5+G...0oLGk9+A..nVJyQo+e...1hxbT5+G..fvnLGk9+A..fSJyQo+e...lhxbT5+G...nnLGk9+A..................................................................PD...PA..............D..........aOyMV..D..HTixbT5+G.....................................im5fB...fw14oNn....FjxbT5+G...0oLGk9+A..nVJyQo+e...1hxbT5+G..fvnLGk9+A..fSJyQo+e...lhxbT5+G...nnLGk9+A...................................................................D...PA..............D..........WOyHV.PD..HTixbT5+G.....................................im5fB...vDD5oNn....FjxbT5+G...0oLGk9+A..nVJyQo+e...1hxbT5+G..fvnLGk9+A..fSJyQo+e...lhxbT5+G...nnLGk9+A..................................................................PD...PA..............D..........COyKV.fD..HTixbT5+G.....................................im5fB...fby4oNn....FjxbT5+G...0oLGk9+A..nVJyQo+e...1hxbT5+G..fvnLGk9+A..fSJyQo+e...lhxbT5+G...nnLGk9+A...................................................................D...PA..............D..........+OyFV.vD..HTixbT5+G.....................................im5fB...n6x4oNn....FjxbT5+G...0oLGk9+A..nVJyQo+e...1hxbT5+G..fvnLGk9+A..fSJyQo+e...lhxbT5+G...nnLGk9+A...................................................................D...PA..............D..........................................................................................................................................................................................................................................................................AD...HFPmA.n7SKxCJ....GvIK7fB...L.........vx6y26.....PA..........vyKEOn.......+++++++C....................flybuE.....B0nLGk9+A....................................v3oNn....vKgdpCJ...fAoLGk9+A..PcJyQo+e...pkxbT5+G..fsnLGk9+A..HLJyQo+e...3jxbT5+G..fonLGk9+A...JJyQo+e....................................................................A...J...............A.........fkyLtE.D...B0nLGk9+A....................................v3oNn....BlSdpCJ...fAoLGk9+A..PcJyQo+e...pkxbT5+G..fsnLGk9+A..HLJyQo+e...3jxbT5+G..fonLGk9+A...JJyQo+e....................................................................A...T...............A.........ffy7tE.H...B0nLGk9+A....................................v3oNn....tnSdpCJ...fAoLGk9+A..PcJyQo+e...pkxbT5+G..fsnLGk9+A..HLJyQo+e...3jxbT5+G..fonLGk9+A...JJyQo+e....................................................................A...T...............A.........fuyrsE.L...B0nLGk9+A....................................v3oNn....pcSdpCJ...fAoLGk9+A..PcJyQo+e...pkxbT5+G..fsnLGk9+A..HLJyQo+e...3jxbT5+G..fonLGk9+A...JJyQo+e....................................................................A...T...............A.........fpybrE.P...B0nLGk9+A....................................v3oNn....VsSdpCJ...fAoLGk9+A..PcJyQo+e...pkxbT5+G..fsnLGk9+A..HLJyQo+e...3jxbT5+G..fonLGk9+A...JJyQo+e....................................................................A...T...............A.........foyLqE.T...B0nLGk9+A....................................v3oNn.....xSdpCJ...fAoLGk9+A..PcJyQo+e...pkxbT5+G..fsnLGk9+A..HLJyQo+e...3jxbT5+G..fonLGk9+A...JJyQo+e..."/>
+    <mappings>
+      <input-mappings>
+        <mapping>
+          <events>
+            <midi type="Note" parameter="0xb" channel="0x1" value="127"/>
+          </events>
+          <controls>
+            <control alias="fam(Player)[0x1].PlayPause"/>
+          </controls>
+          <preset name="Toggler Button">
+            <parameters>
+              <parameter object="invert" key="on" value="off"/>
+            </parameters>
+          </preset>
+        </mapping>
+        <mapping>
+          <events>
+            <midi type="Note" parameter="0xc" channel="0x1" value="127"/>
+          </events>
+          <controls>
+            <control alias="fam(Player)[0x1].Cue"/>
+          </controls>
+          <preset name="Holder Button">
+            <parameters>
+              <parameter object="invert" key="on" value="off"/>
+            </parameters>
+          </preset>
+        </mapping>
+        <mapping>
+          <events>
+            <midi type="Note" parameter="0xb" channel="0x2" value="127"/>
+          </events>
+          <controls>
+            <control alias="fam(Player)[0x2].PlayPause"/>
+          </controls>
+          <preset name="Toggler Button">
+            <parameters>
+              <parameter object="invert" key="on" value="off"/>
+            </parameters>
+          </preset>
+        </mapping>
+        <mapping>
+          <events>
+            <midi type="Note" parameter="0xc" channel="0x2" value="127"/>
+          </events>
+          <controls>
+            <control alias="fam(Player)[0x2].Cue"/>
+          </controls>
+          <preset name="Holder Button">
+            <parameters>
+              <parameter object="invert" key="on" value="off"/>
+            </parameters>
+          </preset>
+        </mapping>
+        <mapping>
+          <events>
+            <midi type="Note" parameter="0x0" channel="0x8" value="127"/>
+          </events>
+          <controls>
+            <control alias="fam(Sampler)[0x1].Pad1Control"/>
+          </controls>
+          <preset name="Holder Button">
+            <parameters>
+              <parameter object="invert" key="on" value="off"/>
+            </parameters>
+          </preset>
+        </mapping>
+        <mapping>
+          <events>
+            <midi type="Note" parameter="0x1" channel="0x8" value="127"/>
+          </events>
+          <controls>
+            <control alias="fam(Sampler)[0x1].Pad2Control"/>
+          </controls>
+          <preset name="Holder Button">
+            <parameters>
+              <parameter object="invert" key="on" value="off"/>
+            </parameters>
+          </preset>
+        </mapping>
+        <mapping>
+          <events>
+            <midi type="Note" parameter="0x2" channel="0x8" value="127"/>
+          </events>
+          <controls>
+            <control alias="fam(Sampler)[0x1].Pad3Control"/>
+          </controls>
+          <preset name="Holder Button">
+            <parameters>
+              <parameter object="invert" key="on" value="off"/>
+            </parameters>
+          </preset>
+        </mapping>
+        <mapping>
+          <events>
+            <midi type="Note" parameter="0x3" channel="0x8" value="127"/>
+          </events>
+          <controls>
+            <control alias="fam(Sampler)[0x1].Pad4Control"/>
+          </controls>
+          <preset name="Holder Button">
+            <parameters>
+              <parameter object="invert" key="on" value="off"/>
+            </parameters>
+          </preset>
+        </mapping>
+        <mapping>
+          <events>
+            <midi type="Note" parameter="0x4" channel="0x8" value="127"/>
+          </events>
+          <controls>
+            <control alias="fam(Sampler)[0x1].Pad5Control"/>
+          </controls>
+          <preset name="Holder Button">
+            <parameters>
+              <parameter object="invert" key="on" value="off"/>
+            </parameters>
+          </preset>
+        </mapping>
+        <mapping>
+          <events>
+            <midi type="Note" parameter="0x5" channel="0x8" value="127"/>
+          </events>
+          <controls>
+            <control alias="fam(Sampler)[0x1].Pad6Control"/>
+          </controls>
+          <preset name="Holder Button">
+            <parameters>
+              <parameter object="invert" key="on" value="off"/>
+            </parameters>
+          </preset>
+        </mapping>
+        <mapping>
+          <events>
+            <midi type="Note" parameter="0x6" channel="0x8" value="127"/>
+          </events>
+          <controls>
+            <control alias="fam(Sampler)[0x1].Pad7Control"/>
+          </controls>
+          <preset name="Holder Button">
+            <parameters>
+              <parameter object="invert" key="on" value="off"/>
+            </parameters>
+          </preset>
+        </mapping>
+        <mapping>
+          <events>
+            <midi type="Note" parameter="0x7" channel="0x8" value="127"/>
+          </events>
+          <controls>
+            <control alias="fam(Sampler)[0x1].Pad8Control"/>
+          </controls>
+          <preset name="Holder Button">
+            <parameters>
+              <parameter object="invert" key="on" value="off"/>
+            </parameters>
+          </preset>
+        </mapping>
+        <mapping>
+          <events>
+            <midi type="Note" parameter="0x0" channel="0xa" value="127"/>
+          </events>
+          <controls>
+            <control alias="fam(Sampler)[0x2].Pad1Control"/>
+          </controls>
+          <preset name="Holder Button">
+            <parameters>
+              <parameter object="invert" key="on" value="off"/>
+            </parameters>
+          </preset>
+        </mapping>
+        <mapping>
+          <events>
+            <midi type="Note" parameter="0x1" channel="0xa" value="127"/>
+          </events>
+          <controls>
+            <control alias="fam(Sampler)[0x2].Pad2Control"/>
+          </controls>
+          <preset name="Holder Button">
+            <parameters>
+              <parameter object="invert" key="on" value="off"/>
+            </parameters>
+          </preset>
+        </mapping>
+        <mapping>
+          <events>
+            <midi type="Note" parameter="0x2" channel="0xa" value="127"/>
+          </events>
+          <controls>
+            <control alias="fam(Sampler)[0x2].Pad3Control"/>
+          </controls>
+          <preset name="Holder Button">
+            <parameters>
+              <parameter object="invert" key="on" value="off"/>
+            </parameters>
+          </preset>
+        </mapping>
+        <mapping>
+          <events>
+            <midi type="Note" parameter="0x3" channel="0xa" value="127"/>
+          </events>
+          <controls>
+            <control alias="fam(Sampler)[0x2].Pad4Control"/>
+          </controls>
+          <preset name="Holder Button">
+            <parameters>
+              <parameter object="invert" key="on" value="off"/>
+            </parameters>
+          </preset>
+        </mapping>
+        <mapping>
+          <events>
+            <midi type="Note" parameter="0x4" channel="0xa" value="127"/>
+          </events>
+          <controls>
+            <control alias="fam(Sampler)[0x2].Pad5Control"/>
+          </controls>
+          <preset name="Holder Button">
+            <parameters>
+              <parameter object="invert" key="on" value="off"/>
+            </parameters>
+          </preset>
+        </mapping>
+        <mapping>
+          <events>
+            <midi type="Note" parameter="0x5" channel="0xa" value="127"/>
+          </events>
+          <controls>
+            <control alias="fam(Sampler)[0x2].Pad6Control"/>
+          </controls>
+          <preset name="Holder Button">
+            <parameters>
+              <parameter object="invert" key="on" value="off"/>
+            </parameters>
+          </preset>
+        </mapping>
+        <mapping>
+          <events>
+            <midi type="Note" parameter="0x6" channel="0xa" value="127"/>
+          </events>
+          <controls>
+            <control alias="fam(Sampler)[0x2].Pad7Control"/>
+          </controls>
+          <preset name="Holder Button">
+            <parameters>
+              <parameter object="invert" key="on" value="off"/>
+            </parameters>
+          </preset>
+        </mapping>
+        <mapping>
+          <events>
+            <midi type="Note" parameter="0x7" channel="0xa" value="127"/>
+          </events>
+          <controls>
+            <control alias="fam(Sampler)[0x2].Pad8Control"/>
+          </controls>
+          <preset name="Holder Button">
+            <parameters>
+              <parameter object="invert" key="on" value="off"/>
+            </parameters>
+          </preset>
+        </mapping>
+        <mapping>
+          <events>
+            <midi type="CC" parameter="0x33" channel="0x1" value="69"/>
+          </events>
+          <controls>
+            <control alias="fam(Sampler)[0x1].SamplerVolume"/>
+          </controls>
+          <preset name="Direct Fader/Knob">
+            <parameters>
+              <parameter object="action-0" key="action" value="SetNormalTakeOver"/>
+              <parameter object="dispatch" key="centerCCandPWvalueRange" value="64 64"/>
+              <parameter object="dispatch" key="useCenteredCCandPW" value="off"/>
+              <parameter object="invert" key="on" value="off"/>
+            </parameters>
+          </preset>
+        </mapping>
+        <mapping>
+          <events>
+            <midi type="CC" parameter="0x33" channel="0x2" value="76"/>
+          </events>
+          <controls>
+            <control alias="fam(Sampler)[0x2].SamplerVolume"/>
+          </controls>
+          <preset name="Direct Fader/Knob">
+            <parameters>
+              <parameter object="action-0" key="action" value="SetNormalTakeOver"/>
+              <parameter object="dispatch" key="centerCCandPWvalueRange" value="64 64"/>
+              <parameter object="dispatch" key="useCenteredCCandPW" value="off"/>
+              <parameter object="invert" key="on" value="off"/>
+            </parameters>
+          </preset>
+        </mapping>
+        <mapping>
+          <events>
+            <midi type="CC" parameter="0x1f" channel="0x7" value="53"/>
+          </events>
+          <controls>
+            <control alias="fam(Mixer).Crossfader"/>
+          </controls>
+          <preset name="Direct Fader/Knob">
+            <parameters>
+              <parameter object="action-0" key="action" value="SetNormalTakeOver"/>
+              <parameter object="dispatch" key="centerCCandPWvalueRange" value="64 64"/>
+              <parameter object="dispatch" key="useCenteredCCandPW" value="off"/>
+              <parameter object="invert" key="on" value="off"/>
+            </parameters>
+          </preset>
+        </mapping>
+        <mapping>
+          <events>
+            <midi type="CC" parameter="0xf" channel="0x1" value="93"/>
+          </events>
+          <controls>
+            <control alias="fam(Mixer).BassGainA"/>
+          </controls>
+          <preset name="Direct Fader/Knob">
+            <parameters>
+              <parameter object="action-0" key="action" value="SetNormalTakeOver"/>
+              <parameter object="dispatch" key="centerCCandPWvalueRange" value="64 64"/>
+              <parameter object="dispatch" key="useCenteredCCandPW" value="off"/>
+              <parameter object="invert" key="on" value="off"/>
+            </parameters>
+          </preset>
+        </mapping>
+        <mapping>
+          <events>
+            <midi type="CC" parameter="0xb" channel="0x1" value="110"/>
+          </events>
+          <controls>
+            <control alias="fam(Mixer).MidGainA"/>
+          </controls>
+          <preset name="Direct Fader/Knob">
+            <parameters>
+              <parameter object="action-0" key="action" value="SetNormalTakeOver"/>
+              <parameter object="dispatch" key="centerCCandPWvalueRange" value="64 64"/>
+              <parameter object="dispatch" key="useCenteredCCandPW" value="off"/>
+              <parameter object="invert" key="on" value="off"/>
+            </parameters>
+          </preset>
+        </mapping>
+        <mapping>
+          <events>
+            <midi type="CC" parameter="0x7" channel="0x1" value="25"/>
+          </events>
+          <controls>
+            <control alias="fam(Mixer).TrebleGainA"/>
+          </controls>
+          <preset name="Direct Fader/Knob">
+            <parameters>
+              <parameter object="action-0" key="action" value="SetNormalTakeOver"/>
+              <parameter object="dispatch" key="centerCCandPWvalueRange" value="64 64"/>
+              <parameter object="dispatch" key="useCenteredCCandPW" value="off"/>
+              <parameter object="invert" key="on" value="off"/>
+            </parameters>
+          </preset>
+        </mapping>
+        <mapping>
+          <events>
+            <midi type="CC" parameter="0x17" channel="0x7" value="8"/>
+          </events>
+          <controls>
+            <control alias="fam(Mixer).FilterA"/>
+          </controls>
+          <preset name="Direct Fader/Knob">
+            <parameters>
+              <parameter object="action-0" key="action" value="SetNormalTakeOver"/>
+              <parameter object="dispatch" key="centerCCandPWvalueRange" value="64 64"/>
+              <parameter object="dispatch" key="useCenteredCCandPW" value="off"/>
+              <parameter object="invert" key="on" value="off"/>
+            </parameters>
+          </preset>
+        </mapping>
+        <mapping>
+          <events>
+            <midi type="CC" parameter="0xf" channel="0x2" value="30"/>
+          </events>
+          <controls>
+            <control alias="fam(Mixer).BassGainB"/>
+          </controls>
+          <preset name="Direct Fader/Knob">
+            <parameters>
+              <parameter object="action-0" key="action" value="SetNormalTakeOver"/>
+              <parameter object="dispatch" key="centerCCandPWvalueRange" value="64 64"/>
+              <parameter object="dispatch" key="useCenteredCCandPW" value="off"/>
+              <parameter object="invert" key="on" value="off"/>
+            </parameters>
+          </preset>
+        </mapping>
+        <mapping>
+          <events>
+            <midi type="CC" parameter="0xb" channel="0x2" value="106"/>
+          </events>
+          <controls>
+            <control alias="fam(Mixer).MidGainB"/>
+          </controls>
+          <preset name="Direct Fader/Knob">
+            <parameters>
+              <parameter object="action-0" key="action" value="SetNormalTakeOver"/>
+              <parameter object="dispatch" key="centerCCandPWvalueRange" value="64 64"/>
+              <parameter object="dispatch" key="useCenteredCCandPW" value="off"/>
+              <parameter object="invert" key="on" value="off"/>
+            </parameters>
+          </preset>
+        </mapping>
+        <mapping>
+          <events>
+            <midi type="CC" parameter="0x7" channel="0x2" value="59"/>
+          </events>
+          <controls>
+            <control alias="fam(Mixer).TrebleGainB"/>
+          </controls>
+          <preset name="Direct Fader/Knob">
+            <parameters>
+              <parameter object="action-0" key="action" value="SetNormalTakeOver"/>
+              <parameter object="dispatch" key="centerCCandPWvalueRange" value="64 64"/>
+              <parameter object="dispatch" key="useCenteredCCandPW" value="off"/>
+              <parameter object="invert" key="on" value="off"/>
+            </parameters>
+          </preset>
+        </mapping>
+        <mapping>
+          <events>
+            <midi type="CC" parameter="0x18" channel="0x7" value="125"/>
+          </events>
+          <controls>
+            <control alias="fam(Mixer).FilterB"/>
+          </controls>
+          <preset name="Direct Fader/Knob">
+            <parameters>
+              <parameter object="action-0" key="action" value="SetNormalTakeOver"/>
+              <parameter object="dispatch" key="centerCCandPWvalueRange" value="64 64"/>
+              <parameter object="dispatch" key="useCenteredCCandPW" value="off"/>
+              <parameter object="invert" key="on" value="off"/>
+            </parameters>
+          </preset>
+        </mapping>
+        <mapping>
+          <events>
+            <midi type="CC" parameter="0x13" channel="0x1" value="93"/>
+          </events>
+          <controls>
+            <control alias="fam(Mixer).VolumeA"/>
+          </controls>
+          <preset name="Direct Fader/Knob">
+            <parameters>
+              <parameter object="action-0" key="action" value="SetNormalTakeOver"/>
+              <parameter object="dispatch" key="centerCCandPWvalueRange" value="64 64"/>
+              <parameter object="dispatch" key="useCenteredCCandPW" value="off"/>
+              <parameter object="invert" key="on" value="off"/>
+            </parameters>
+          </preset>
+        </mapping>
+        <mapping>
+          <events>
+            <midi type="CC" parameter="0x13" channel="0x2" value="123"/>
+          </events>
+          <controls>
+            <control alias="fam(Mixer).VolumeB"/>
+          </controls>
+          <preset name="Direct Fader/Knob">
+            <parameters>
+              <parameter object="action-0" key="action" value="SetNormalTakeOver"/>
+              <parameter object="dispatch" key="centerCCandPWvalueRange" value="64 64"/>
+              <parameter object="dispatch" key="useCenteredCCandPW" value="off"/>
+              <parameter object="invert" key="on" value="off"/>
+            </parameters>
+          </preset>
+        </mapping>
+        <mapping>
+          <events>
+            <midi type="CC" parameter="0x0" channel="0x1" value="16"/>
+          </events>
+          <controls>
+            <control alias="fam(Player)[0x1].PitchValue"/>
+          </controls>
+          <preset name="Direct Fader/Knob">
+            <parameters>
+              <parameter object="action-0" key="action" value="SetNormalTakeOver"/>
+              <parameter object="dispatch" key="centerCCandPWvalueRange" value="64 64"/>
+              <parameter object="dispatch" key="useCenteredCCandPW" value="off"/>
+              <parameter object="invert" key="on" value="on"/>
+            </parameters>
+          </preset>
+        </mapping>
+        <mapping>
+          <events>
+            <midi type="Note" parameter="0x60" channel="0x1" value="0"/>
+          </events>
+          <controls>
+            <control alias="fam(Player)[0x1].PitchRange"/>
+          </controls>
+          <preset name="Inc.-Dec. Button">
+            <parameters>
+              <parameter object="action-0" key="integer" value="1"/>
+              <parameter object="dispatch" key="interpretCCasNote" value="off"/>
+              <parameter object="metronom" key="Repeat Acceleration" value="0.1"/>
+              <parameter object="metronom" key="Repeat Time" value="0"/>
+              <parameter object="metronom" key="Start Time" value="500"/>
+            </parameters>
+          </preset>
+        </mapping>
+        <mapping>
+          <events>
+            <midi type="Note" parameter="0x36" channel="0x1" value="127"/>
+            <midi type="CC" parameter="0x22" channel="0x1" value="65"/>
+            <midi type="CC" parameter="0x21" channel="0x1" value="65"/>
+          </events>
+          <controls>
+            <control alias="fam(Player)[0x1].ComboJog"/>
+          </controls>
+          <preset name="Touch Alt.">
+            <parameters>
+              <parameter object="jog" key="Backward Tick Increment Range" value="-1 -64"/>
+              <parameter object="jog" key="Backward Value Range" value="63 0"/>
+              <parameter object="jog" key="Built-in Period" value="0"/>
+              <parameter object="jog" key="Forward Tick Increment Range" value="1 127"/>
+              <parameter object="jog" key="Forward Value Range" value="65 255"/>
+              <parameter object="jog" key="Has Null Value" value="off"/>
+              <parameter object="jog" key="Move till Stop" value="off"/>
+              <parameter object="jog" key="Ms Per Turn" value="1800"/>
+              <parameter object="jog" key="Pitch Bend when No Touch" value="on"/>
+              <parameter object="jog" key="Sensitivity" value="0.2"/>
+              <parameter object="jog" key="Ticks Per Turn" value="300"/>
+              <parameter object="stop timer" key="Repeat Time" value="100"/>
+            </parameters>
+          </preset>
+        </mapping>
+        <mapping>
+          <events>
+            <midi type="Note" parameter="0x36" channel="0x2" value="127"/>
+            <midi type="CC" parameter="0x22" channel="0x2" value="63"/>
+            <midi type="CC" parameter="0x21" channel="0x2" value="65"/>
+          </events>
+          <controls>
+            <control alias="fam(Player)[0x2].ComboJog"/>
+          </controls>
+          <preset name="Touch Alt.">
+            <parameters>
+              <parameter object="jog" key="Backward Tick Increment Range" value="-1 -64"/>
+              <parameter object="jog" key="Backward Value Range" value="63 0"/>
+              <parameter object="jog" key="Built-in Period" value="0"/>
+              <parameter object="jog" key="Forward Tick Increment Range" value="1 127"/>
+              <parameter object="jog" key="Forward Value Range" value="65 255"/>
+              <parameter object="jog" key="Has Null Value" value="off"/>
+              <parameter object="jog" key="Move till Stop" value="off"/>
+              <parameter object="jog" key="Ms Per Turn" value="1800"/>
+              <parameter object="jog" key="Pitch Bend when No Touch" value="on"/>
+              <parameter object="jog" key="Sensitivity" value="0.2"/>
+              <parameter object="jog" key="Ticks Per Turn" value="300"/>
+              <parameter object="stop timer" key="Repeat Time" value="100"/>
+            </parameters>
+          </preset>
+        </mapping>
+        <mapping>
+          <events>
+            <midi type="CC" parameter="0x0" channel="0x2" value="112"/>
+          </events>
+          <controls>
+            <control alias="fam(Player)[0x2].PitchValue"/>
+          </controls>
+          <preset name="Direct Fader/Knob">
+            <parameters>
+              <parameter object="action-0" key="action" value="SetNormalTakeOver"/>
+              <parameter object="dispatch" key="centerCCandPWvalueRange" value="64 64"/>
+              <parameter object="dispatch" key="useCenteredCCandPW" value="off"/>
+              <parameter object="invert" key="on" value="on"/>
+            </parameters>
+          </preset>
+        </mapping>
+        <mapping>
+          <events>
+            <midi type="Note" parameter="0x60" channel="0x2" value="127"/>
+          </events>
+          <controls>
+            <control alias="fam(Player)[0x2].PitchRange"/>
+          </controls>
+          <preset name="Inc.-Dec. Button">
+            <parameters>
+              <parameter object="action-0" key="integer" value="1"/>
+              <parameter object="dispatch" key="interpretCCasNote" value="off"/>
+              <parameter object="metronom" key="Repeat Acceleration" value="0.1"/>
+              <parameter object="metronom" key="Repeat Time" value="0"/>
+              <parameter object="metronom" key="Start Time" value="500"/>
+            </parameters>
+          </preset>
+        </mapping>
+        <mapping>
+          <events>
+            <midi type="Note" parameter="0x58" channel="0x2" value="0"/>
+          </events>
+          <controls>
+            <control alias="fam(Player)[0x2].SyncWithMaster"/>
+          </controls>
+          <preset name="Holder Button">
+            <parameters>
+              <parameter object="invert" key="on" value="off"/>
+            </parameters>
+          </preset>
+        </mapping>
+        <mapping>
+          <events>
+            <midi type="Note" parameter="0x58" channel="0x1" value="0"/>
+          </events>
+          <controls>
+            <control alias="fam(Player)[0x1].SyncWithMaster"/>
+          </controls>
+          <preset name="Holder Button">
+            <parameters>
+              <parameter object="invert" key="on" value="off"/>
+            </parameters>
+          </preset>
+        </mapping>
+        <mapping>
+          <events>
+            <midi type="Note" parameter="0x54" channel="0x1" value="127"/>
+          </events>
+          <controls>
+            <control alias="fam(Mixer).CueMonitorA"/>
+          </controls>
+          <preset name="Toggler Button">
+            <parameters>
+              <parameter object="invert" key="on" value="off"/>
+            </parameters>
+          </preset>
+        </mapping>
+        <mapping>
+          <events>
+            <midi type="Note" parameter="0x54" channel="0x2" value="127"/>
+          </events>
+          <controls>
+            <control alias="fam(Mixer).CueMonitorB"/>
+          </controls>
+          <preset name="Toggler Button">
+            <parameters>
+              <parameter object="invert" key="on" value="off"/>
+            </parameters>
+          </preset>
+        </mapping>
+        <mapping>
+          <events>
+            <midi type="Note" parameter="0x59" channel="0x7" value="127"/>
+          </events>
+          <controls>
+            <control alias="fam(MMTracker).TracksPlayerNext"/>
+          </controls>
+          <preset name="Trigger Button">
+            <parameters>
+              <parameter object="metronom" key="Repeat Acceleration" value="0.1"/>
+              <parameter object="metronom" key="Repeat Time" value="0"/>
+              <parameter object="metronom" key="Start Time" value="500"/>
+            </parameters>
+          </preset>
+        </mapping>
+      </input-mappings>
+      <output-mappings>
+        <device-event name="Shutdown">
+          <midi type="Note" parameter="0xb" channel="0x1" value="0"/>
+          <midi type="Note" parameter="0xc" channel="0x1" value="0"/>
+          <midi type="Note" parameter="0xb" channel="0x2" value="0"/>
+          <midi type="Note" parameter="0xc" channel="0x2" value="0"/>
+        </device-event>
+        <device-event name="Startup">
+          <midi type="Note" parameter="0xb" channel="0x1" value="0"/>
+          <midi type="Note" parameter="0xc" channel="0x1" value="0"/>
+          <midi type="Note" parameter="0xb" channel="0x2" value="0"/>
+          <midi type="Note" parameter="0xc" channel="0x2" value="0"/>
+        </device-event>
+        <mapping>
+          <control alias="fam(Player)[0x1].PlayPause" value="false"/>
+          <midi type="Note" parameter="0xb" channel="0x1" value="0"/>
+        </mapping>
+        <mapping>
+          <control alias="fam(Player)[0x1].PlayPause" value="true"/>
+          <midi type="Note" parameter="0xb" channel="0x1" value="127"/>
+        </mapping>
+        <mapping>
+          <control alias="fam(Player)[0x1].Cue" value="false"/>
+          <midi type="Note" parameter="0xc" channel="0x1" value="0"/>
+        </mapping>
+        <mapping>
+          <control alias="fam(Player)[0x1].Cue" value="true"/>
+          <midi type="Note" parameter="0xc" channel="0x1" value="127"/>
+        </mapping>
+        <mapping>
+          <control alias="fam(Player)[0x1].SyncWithMaster" value="false"/>
+          <midi type="Note" parameter="0x58" channel="0x1" value="0"/>
+        </mapping>
+        <mapping>
+          <control alias="fam(Player)[0x1].SyncWithMaster" value="true"/>
+          <midi type="Note" parameter="0x58" channel="0x1" value="127"/>
+        </mapping>
+        <mapping>
+          <control alias="fam(Player)[0x1].PitchValue" value="0%"/>
+          <midi type="CC" parameter="0x20" channel="0x1" value="114"/>
+        </mapping>
+        <mapping>
+          <control alias="fam(Player)[0x2].PlayPause" value="false"/>
+          <midi type="Note" parameter="0xb" channel="0x2" value="0"/>
+        </mapping>
+        <mapping>
+          <control alias="fam(Player)[0x2].PlayPause" value="true"/>
+          <midi type="Note" parameter="0xb" channel="0x2" value="127"/>
+        </mapping>
+        <mapping>
+          <control alias="fam(Player)[0x2].Cue" value="false"/>
+          <midi type="Note" parameter="0xc" channel="0x2" value="0"/>
+        </mapping>
+        <mapping>
+          <control alias="fam(Player)[0x2].Cue" value="true"/>
+          <midi type="Note" parameter="0xc" channel="0x2" value="127"/>
+        </mapping>
+        <mapping>
+          <control alias="fam(Player)[0x2].SyncWithMaster" value="false"/>
+          <midi type="Note" parameter="0x58" channel="0x2" value="0"/>
+        </mapping>
+        <mapping>
+          <control alias="fam(Player)[0x2].SyncWithMaster" value="true"/>
+          <midi type="Note" parameter="0x58" channel="0x2" value="127"/>
+        </mapping>
+        <mapping>
+          <control alias="fam(Player)[0x2].PitchValue" value="0%"/>
+          <midi type="CC" parameter="0x20" channel="0x2" value="49"/>
+        </mapping>
+        <mapping>
+          <control alias="fam(Mixer).Crossfader" value="0%"/>
+          <midi type="CC" parameter="0x3f" channel="0x7" value="123"/>
+        </mapping>
+        <mapping>
+          <control alias="fam(Mixer).VolumeA" value="0%"/>
+          <midi type="CC" parameter="0x13" channel="0x1" value="93"/>
+        </mapping>
+        <mapping>
+          <control alias="fam(Mixer).BassGainA" value="0%"/>
+          <midi type="CC" parameter="0x2f" channel="0x1" value="85"/>
+        </mapping>
+        <mapping>
+          <control alias="fam(Mixer).MidGainA" value="0%"/>
+          <midi type="CC" parameter="0x2b" channel="0x1" value="51"/>
+        </mapping>
+        <mapping>
+          <control alias="fam(Mixer).TrebleGainA" value="0%"/>
+          <midi type="CC" parameter="0x27" channel="0x1" value="34"/>
+        </mapping>
+        <mapping>
+          <control alias="fam(Mixer).FilterA" value="0%"/>
+          <midi type="CC" parameter="0x37" channel="0x7" value="102"/>
+        </mapping>
+        <mapping>
+          <control alias="fam(Mixer).CueMonitorA" value="false"/>
+          <midi type="Note" parameter="0x54" channel="0x1" value="0"/>
+        </mapping>
+        <mapping>
+          <control alias="fam(Mixer).CueMonitorA" value="true"/>
+          <midi type="Note" parameter="0x54" channel="0x1" value="127"/>
+        </mapping>
+        <mapping>
+          <control alias="fam(Mixer).VolumeB" value="0%"/>
+          <midi type="CC" parameter="0x13" channel="0x2" value="123"/>
+        </mapping>
+        <mapping>
+          <control alias="fam(Mixer).BassGainB" value="0%"/>
+          <midi type="CC" parameter="0x2f" channel="0x2" value="118"/>
+        </mapping>
+        <mapping>
+          <control alias="fam(Mixer).MidGainB" value="0%"/>
+          <midi type="CC" parameter="0x2b" channel="0x2" value="34"/>
+        </mapping>
+        <mapping>
+          <control alias="fam(Mixer).TrebleGainB" value="0%"/>
+          <midi type="CC" parameter="0x27" channel="0x2" value="85"/>
+        </mapping>
+        <mapping>
+          <control alias="fam(Mixer).FilterB" value="0%"/>
+          <midi type="CC" parameter="0x38" channel="0x7" value="126"/>
+        </mapping>
+        <mapping>
+          <control alias="fam(Mixer).CueMonitorB" value="false"/>
+          <midi type="Note" parameter="0x54" channel="0x2" value="0"/>
+        </mapping>
+        <mapping>
+          <control alias="fam(Mixer).CueMonitorB" value="true"/>
+          <midi type="Note" parameter="0x54" channel="0x2" value="127"/>
+        </mapping>
+        <mapping>
+          <control alias="fam(Sampler)[0x1].SamplerVolume" value="0%"/>
+          <midi type="CC" parameter="0x33" channel="0x1" value="69"/>
+        </mapping>
+        <mapping>
+          <control alias="fam(Sampler)[0x1].Pad1Control" value="false"/>
+          <midi type="Note" parameter="0x0" channel="0x8" value="0"/>
+        </mapping>
+        <mapping>
+          <control alias="fam(Sampler)[0x1].Pad1Control" value="true"/>
+          <midi type="Note" parameter="0x0" channel="0x8" value="127"/>
+        </mapping>
+        <mapping>
+          <control alias="fam(Sampler)[0x1].Pad2Control" value="false"/>
+          <midi type="Note" parameter="0x1" channel="0x8" value="0"/>
+        </mapping>
+        <mapping>
+          <control alias="fam(Sampler)[0x1].Pad2Control" value="true"/>
+          <midi type="Note" parameter="0x1" channel="0x8" value="127"/>
+        </mapping>
+        <mapping>
+          <control alias="fam(Sampler)[0x1].Pad3Control" value="false"/>
+          <midi type="Note" parameter="0x2" channel="0x8" value="0"/>
+        </mapping>
+        <mapping>
+          <control alias="fam(Sampler)[0x1].Pad3Control" value="true"/>
+          <midi type="Note" parameter="0x2" channel="0x8" value="127"/>
+        </mapping>
+        <mapping>
+          <control alias="fam(Sampler)[0x1].Pad4Control" value="false"/>
+          <midi type="Note" parameter="0x3" channel="0x8" value="0"/>
+        </mapping>
+        <mapping>
+          <control alias="fam(Sampler)[0x1].Pad4Control" value="true"/>
+          <midi type="Note" parameter="0x3" channel="0x8" value="127"/>
+        </mapping>
+        <mapping>
+          <control alias="fam(Sampler)[0x1].Pad5Control" value="false"/>
+          <midi type="Note" parameter="0x4" channel="0x8" value="0"/>
+        </mapping>
+        <mapping>
+          <control alias="fam(Sampler)[0x1].Pad5Control" value="true"/>
+          <midi type="Note" parameter="0x4" channel="0x8" value="127"/>
+        </mapping>
+        <mapping>
+          <control alias="fam(Sampler)[0x1].Pad6Control" value="false"/>
+          <midi type="Note" parameter="0x5" channel="0x8" value="0"/>
+        </mapping>
+        <mapping>
+          <control alias="fam(Sampler)[0x1].Pad6Control" value="true"/>
+          <midi type="Note" parameter="0x5" channel="0x8" value="127"/>
+        </mapping>
+        <mapping>
+          <control alias="fam(Sampler)[0x1].Pad7Control" value="false"/>
+          <midi type="Note" parameter="0x6" channel="0x8" value="0"/>
+        </mapping>
+        <mapping>
+          <control alias="fam(Sampler)[0x1].Pad7Control" value="true"/>
+          <midi type="Note" parameter="0x6" channel="0x8" value="127"/>
+        </mapping>
+        <mapping>
+          <control alias="fam(Sampler)[0x1].Pad8Control" value="false"/>
+          <midi type="Note" parameter="0x7" channel="0x8" value="0"/>
+        </mapping>
+        <mapping>
+          <control alias="fam(Sampler)[0x1].Pad8Control" value="true"/>
+          <midi type="Note" parameter="0x7" channel="0x8" value="127"/>
+        </mapping>
+        <mapping>
+          <control alias="fam(Sampler)[0x2].SamplerVolume" value="0%"/>
+          <midi type="CC" parameter="0x33" channel="0x2" value="76"/>
+        </mapping>
+        <mapping>
+          <control alias="fam(Sampler)[0x2].Pad1Control" value="false"/>
+          <midi type="Note" parameter="0x0" channel="0xa" value="0"/>
+        </mapping>
+        <mapping>
+          <control alias="fam(Sampler)[0x2].Pad1Control" value="true"/>
+          <midi type="Note" parameter="0x0" channel="0xa" value="127"/>
+        </mapping>
+        <mapping>
+          <control alias="fam(Sampler)[0x2].Pad2Control" value="false"/>
+          <midi type="Note" parameter="0x1" channel="0xa" value="0"/>
+        </mapping>
+        <mapping>
+          <control alias="fam(Sampler)[0x2].Pad2Control" value="true"/>
+          <midi type="Note" parameter="0x1" channel="0xa" value="127"/>
+        </mapping>
+        <mapping>
+          <control alias="fam(Sampler)[0x2].Pad3Control" value="false"/>
+          <midi type="Note" parameter="0x2" channel="0xa" value="0"/>
+        </mapping>
+        <mapping>
+          <control alias="fam(Sampler)[0x2].Pad3Control" value="true"/>
+          <midi type="Note" parameter="0x2" channel="0xa" value="127"/>
+        </mapping>
+        <mapping>
+          <control alias="fam(Sampler)[0x2].Pad4Control" value="false"/>
+          <midi type="Note" parameter="0x3" channel="0xa" value="0"/>
+        </mapping>
+        <mapping>
+          <control alias="fam(Sampler)[0x2].Pad4Control" value="true"/>
+          <midi type="Note" parameter="0x3" channel="0xa" value="127"/>
+        </mapping>
+        <mapping>
+          <control alias="fam(Sampler)[0x2].Pad5Control" value="false"/>
+          <midi type="Note" parameter="0x4" channel="0xa" value="0"/>
+        </mapping>
+        <mapping>
+          <control alias="fam(Sampler)[0x2].Pad5Control" value="true"/>
+          <midi type="Note" parameter="0x4" channel="0xa" value="127"/>
+        </mapping>
+        <mapping>
+          <control alias="fam(Sampler)[0x2].Pad6Control" value="false"/>
+          <midi type="Note" parameter="0x5" channel="0xa" value="0"/>
+        </mapping>
+        <mapping>
+          <control alias="fam(Sampler)[0x2].Pad6Control" value="true"/>
+          <midi type="Note" parameter="0x5" channel="0xa" value="127"/>
+        </mapping>
+        <mapping>
+          <control alias="fam(Sampler)[0x2].Pad7Control" value="false"/>
+          <midi type="Note" parameter="0x6" channel="0xa" value="0"/>
+        </mapping>
+        <mapping>
+          <control alias="fam(Sampler)[0x2].Pad7Control" value="true"/>
+          <midi type="Note" parameter="0x6" channel="0xa" value="127"/>
+        </mapping>
+        <mapping>
+          <control alias="fam(Sampler)[0x2].Pad8Control" value="false"/>
+          <midi type="Note" parameter="0x7" channel="0xa" value="0"/>
+        </mapping>
+        <mapping>
+          <control alias="fam(Sampler)[0x2].Pad8Control" value="true"/>
+          <midi type="Note" parameter="0x7" channel="0xa" value="127"/>
+        </mapping>
+      </output-mappings>
+    </mappings>
+  </controller>
+</main>
